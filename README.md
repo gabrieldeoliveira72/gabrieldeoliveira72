@@ -27,7 +27,7 @@
 
 - 🚀 **Foco Atual**: Desenvolvimento de aplicações com **LLMs locais**, sistemas inteligentes de **Trading Quantitativo** e aplicações full-stack com **Next.js**.
 - 💡 **Interesses**: IA Aplicada, Machine Learning, Otimização Matemática, Algoritmos Genéticos e Segurança da Informação.
-- 🎓 **Formação/Estudos**: Constante evolução em arquitetura de software, design patterns e desenvolvimento orientado a boas práticas (Clean Code, SOLID).
+- 🎓 **Evolução Contínua**: Foco em arquitetura de software, design patterns e desenvolvimento orientado a boas práticas (Clean Code, SOLID).
 
 ---
 
@@ -103,13 +103,13 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabrieldeoliveira72&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrieldeoliveira72&layout=compact&theme=tokyonight&hide_border=true" alt="Top Linguagens" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrieldeoliveira72&theme=tokyonight" alt="Estatísticas Detalhadas" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrieldeoliveira72&theme=tokyonight" alt="Linguagens por Repositório" width="49%" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=gabrieldeoliveira72&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%" />
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrieldeoliveira72&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="99%" />
+</p>
 
 ---
 
