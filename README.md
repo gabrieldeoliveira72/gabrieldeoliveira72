@@ -24,7 +24,7 @@ Desenvolvo aplicações em **PHP (Laravel), Python, Java, JavaScript/Node.js e R
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,figma,linux,vscode&theme=dark" alt="Banco de Dados e Ferramentas" />
 </p>
 
-- **Qualidade & Suporte:** Testes funcionais, exploratórios e de regressão · Reporte de bugs · Análise de logs · Atendimento N1 & Acesso Remoto
+- **Qualidade & Suporte:** Testes funcionais, exploratórios e de regressão · Reporte de bugs · Análise de logs · Atendimento & Acesso Remoto
 - **IA & Automações:** Engenharia de prompts e LLMs aplicados a dev/QA/documentação · Automação de rotinas com Python, scripts e APIs
 - **Processos & Ferramentas:** Engenharia de Requisitos · Scrum & Kanban · Jira · Pacote Office
 
