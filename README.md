@@ -9,7 +9,7 @@
 
 ### Sobre
 
-Graduando em **Engenharia de Software pela UTFPR** (Dois Vizinhos – PR), com atuação prática no ciclo completo de sistemas: levantamento de requisitos, modelagem relacional (DER/SQL), desenvolvimento web, testes funcionais, análise de logs e suporte técnico a usuários.
+Graduado em **Engenharia de Software pela UTFPR** (Dois Vizinhos – PR), com atuação prática no ciclo completo de sistemas: levantamento de requisitos, modelagem relacional (DER/SQL), desenvolvimento web, testes funcionais, análise de logs e suporte técnico a usuários.
 
 Desenvolvo aplicações em **PHP (Laravel), Python, Java, JavaScript/Node.js e React**, aplicando **Inteligência Artificial e automações** para otimizar rotinas, testes, documentação e produtividade.
 
