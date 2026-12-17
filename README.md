@@ -48,6 +48,10 @@ Desenvolvo aplicações em **PHP (Laravel), Python, Java, JavaScript/Node.js e R
 
 ---
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrieldeoliveira72&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=94A3B8&text_color=94A3B8" alt="Linguagens mais usadas" height="145" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="Gráfico 3D de Contribuições no GitHub" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+  </picture>
 </p>
